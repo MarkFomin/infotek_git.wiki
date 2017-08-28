@@ -1,3 +1,3 @@
 Welcome to the infotek_git wiki!
 
-Try this link on the next page [link](https://github.com/MarkFomin/infotek_git/wiki/Page1).
+Try this [link](https://github.com/MarkFomin/infotek_git/wiki/Page1) to go to the next page.
